@@ -31,7 +31,7 @@
     "timeout": 300000,
     "retryTimes": 3,
     "skipProjectIdFetch": false,
-    "useNativeAxios": false,
+    "useNativeAxios": true,
     "useContextSystemPrompt": true,
     "officialPromptPosition": "before",
     "mergeSystemPrompt": true,
